@@ -43,11 +43,10 @@ Or run the packaged artifact:
 java -jar target/library-0.0.1-SNAPSHOT.war
 ```
 
-After the app starts, open http://localhost:8080/ (redirects to `/books`).
+After the app starts, (redirects to `/books`).
 
 H2 console
 
-The H2 console is available at http://localhost:8080/h2-console
 
 JDBC URL (default): `jdbc:h2:mem:librarydb`
 Username: `sa` (no password)
